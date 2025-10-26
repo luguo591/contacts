@@ -1,0 +1,46 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python packaging / build
+build/
+dist/
+*.egg-info/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Docker artifacts
+*.pid
+*.tar
+*.bak
+
+# Local config or credentials
+.env.local
+.env.development
+.env.production
+
+# Ignore SQLite or local DBs if any
+*.sqlite3
+instance/
